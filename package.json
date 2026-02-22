@@ -1,0 +1,24 @@
+{
+    "name": "ecommerce-automation-scripts",
+    "version": "1.0.0",
+    "description": "A collection of lightweight webhook catchers for e-commerce automation.",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "ecommerce",
+        "automation",
+        "webhook",
+        "cart",
+        "abandonment"
+    ],
+    "author": "ToolWise Open Source",
+    "license": "MIT",
+    "dependencies": {
+        "express": "^4.18.2",
+        "axios": "^1.6.0",
+        "dotenv": "^16.3.1"
+    }
+}
